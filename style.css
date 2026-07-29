@@ -4,21 +4,20 @@ body {
   min-height: 100vh;
 }
 
-.sidebar {
-  width: 300px;
-  background: royalblue;
-  box-sizing: border-box;
-}
-
 .card {
   border: 1px solid #eee;
-  box-shadow: 2px 4px 16px rgba(0,0,0,.06);
+  box-shadow: 2px 4px 16px rgba(0,0,0,.1);
   border-radius: 4px;
+  width:300px;
+  flex-shrink:1;
+  padding:1em;
 }
 
 a {
     text-decoration:none;
     color:white;
+    font-weight:600;
+    font-size:16px;
 }
 
 li {
@@ -41,10 +40,12 @@ li {
     font-weight:1000;
 }
 .sidebar {
-    width:25vh;
+    background: royalblue;
+    box-sizing: border-box;
     height:87vh;
     display:flex;
-    flex-direction:column;
+    flex-flow:column nowrap;
+    flex:0 0 300px;
     row-gap:10px;
     padding:10px;
     margin:0;
@@ -59,4 +60,11 @@ li {
     display:flex;
     align-items:center;
     justify-content:center;
+}
+.content.main {
+    display:flex;
+    flex-wrap:wrap;
+    gap:1em 1em;
+    padding: 0 20px;
+    margin: 20px 0;
 }
